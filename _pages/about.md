@@ -33,6 +33,11 @@ My current work spans robust query processing and databases for agents. Building
 
 <ul class="publication-list">
   <li class="publication-entry">
+    <p class="publication-title">WaRP: Workload-Aware Request Planning for Vector Retrieval on Object Storage.</p>
+    <p>Ruipeng Wan, Xinyu Zeng, <strong>Yiming Qiao</strong>, Huanchen Zhang.</p>
+    <p class="publication-venue">Proceedings of the VLDB Endowment <span class="venue-tag">(PVLDB)</span>. Accepted.</p>
+  </li>
+  <li class="publication-entry">
     <p class="publication-title">Entropy-based compaction for LSM-trees.</p>
     <p>Jiansheng Qiu, Fangzhou Yuan, Hengrui Wang, <strong>Yiming Qiao</strong>, Siyuan Bai, Lei Yu, Huanchen Zhang.</p>
     <p class="publication-venue">Proceedings of the ACM on Management of Data <span class="venue-tag">(SIGMOD'27)</span>. Accepted.</p>
@@ -51,11 +56,6 @@ My current work spans robust query processing and databases for agents. Building
     <p class="publication-title"><a href="https://www.vldb.org/pvldb/vol17/p2528-zhang.pdf">Blitzcrank: Fast Semantic Compression for In-memory Online Transaction Processing.</a></p>
     <p><strong>Yiming Qiao</strong>, Yihan Gao, Huanchen Zhang.</p>
     <p class="publication-venue">Proceedings of the VLDB Endowment <span class="venue-tag">(VLDB'24)</span> 17, no. 10, pp. 2528–2540. <span class="publication-links"><a href="https://github.com/YimingQiao/Blitzcrank">[Code]</a> <a href="../files/YimingQiao-Blitzcrank.pdf">[Slides]</a></span></p>
-  </li>
-  <li class="publication-entry">
-    <p class="publication-title">DSPNet: A Lightweight Dilated Convolution Neural Networks for Spectral Deconvolution with Self-paced Learning.</p>
-    <p>Hu Zhu*, <strong>Yiming Qiao</strong>*, Guoxia Xu, Lizhen Deng, and Yu-Feng Yu.</p>
-    <p class="publication-venue">IEEE Transactions on Industrial Informatics <span class="venue-tag">(TII)</span> 16, no. 12 (2019): 7392–7401. (*Equal Contribution)</p>
   </li>
 </ul>
 
