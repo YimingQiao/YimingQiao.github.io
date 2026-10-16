@@ -35,7 +35,7 @@ My current work spans robust query processing and databases for agents. Building
   <li class="publication-entry">
     <p class="publication-title">WaRP: Workload-Aware Request Planning for Vector Retrieval on Object Storage.</p>
     <p>Ruipeng Wan, Xinyu Zeng, <strong>Yiming Qiao</strong>, Huanchen Zhang.</p>
-    <p class="publication-venue">Proceedings of the VLDB Endowment <span class="venue-tag">(PVLDB)</span>. Accepted.</p>
+    <p class="publication-venue">Proceedings of the VLDB Endowment <span class="venue-tag">(VLDB'27)</span>. Accepted.</p>
   </li>
   <li class="publication-entry">
     <p class="publication-title">Entropy-based compaction for LSM-trees.</p>
