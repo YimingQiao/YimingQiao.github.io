@@ -38,7 +38,7 @@ My current work spans robust query processing and databases for agents. Building
     <p class="publication-venue">Proceedings of the VLDB Endowment <span class="venue-tag">(VLDB'27)</span>. Accepted.</p>
   </li>
   <li class="publication-entry">
-    <p class="publication-title">Entropy-based compaction for LSM-trees.</p>
+    <p class="publication-title">Entropy-based Compaction for LSM-trees.</p>
     <p>Jiansheng Qiu, Fangzhou Yuan, Hengrui Wang, <strong>Yiming Qiao</strong>, Siyuan Bai, Lei Yu, Huanchen Zhang.</p>
     <p class="publication-venue">Proceedings of the ACM on Management of Data <span class="venue-tag">(SIGMOD'27)</span>. Accepted.</p>
   </li>
