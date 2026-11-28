@@ -24,7 +24,7 @@ My current work spans robust query processing and databases for agents. Building
 <div class="news-list">
   <div class="news-item">
     <time class="news-item__label" datetime="2026-09">Sep. 2026</time>
-    <p>We released <strong>Bloom</strong> for <a href="https://github.com/YimingQiao/bloom">DuckDB</a>, <a href="https://github.com/YimingQiao/bloompg">PostgreSQL</a>, and <a href="https://github.com/YimingQiao/datafusion-bloom">Apache DataFusion</a> for faster, join-order-robust queries: up to <a href="https://github.com/YimingQiao/bloompg#results"><strong>4.14× speedup</strong></a> on CEB IMDB (PostgreSQL; queries completed by both systems).</p>
+    <p>We released <strong>Bloom</strong> for <a href="https://github.com/YimingQiao/bloom">DuckDB</a>, <a href="https://github.com/YimingQiao/bloompg">PostgreSQL</a>, and <a href="https://github.com/YimingQiao/datafusion-bloom">Apache DataFusion</a> for faster, join-order-robust queries.</p>
   </div>
 </div>
 
