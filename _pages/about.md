@@ -11,7 +11,7 @@ redirect_from:
 
 I received my Ph.D. in Computer Science at the [Institute for Interdisciplinary Information Sciences (IIIS)](https://iiis.tsinghua.edu.cn/en/), Tsinghua University, where I was advised by [Prof. Huanchen Zhang](https://people.iiis.tsinghua.edu.cn/~huanchen/). I also visited [Centrum Wiskunde & Informatica (CWI)](https://www.cwi.nl/) in the Netherlands, where I worked with [Prof. Peter Boncz](https://homepages.cwi.nl/~boncz/). My research focuses on database management systems, particularly query execution engines, query optimization, and data compression. I received my B.Eng. from Nanjing University of Posts and Telecommunications in 2021.
 
-My current work spans query execution and optimization, AI systems, and data systems for agents. In query execution and optimization, our [RPT+](../files/rpt_plus.pdf) work combines query optimization and execution. In AI systems, I explore inference optimization, KV cache management, and data pipelines for Physical AI. I also explore how analytical databases and cloud services can support agents in storing, querying, and analyzing data.
+My current work spans query execution and optimization, AI systems, and data systems for agents. [RPT+](../files/rpt_plus.pdf) is one of my representative works in query execution and optimization. My related open-source work includes [Bloom (GitHub)](https://github.com/YimingQiao/bloom). In AI systems, I explore inference optimization, KV cache management, and data pipelines for Physical AI. I also explore how analytical databases and cloud services can support agents in storing, querying, and analyzing data.
 
 <!--
 <br>
